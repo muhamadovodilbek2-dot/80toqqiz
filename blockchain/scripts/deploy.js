@@ -6,7 +6,7 @@ async function main() {
   console.log("Deploying contracts with the account:", deployer.address);
 
   // The address from the user request
-  const initialOwner = "0xA89c45b89b0558e866c5B983E27a61Df6b0FA968";
+  const initialOwner = "0x7b6AAE8F15b2C6b6d4F5b1Aa1970639e37b4Bd8A";
 
   const RealEstate = await hre.ethers.getContractFactory("RealEstate");
   const realEstate = await RealEstate.deploy(initialOwner);

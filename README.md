@@ -1,6 +1,6 @@
-# EstateChain - Blokcheyn Asosidagi Ko'chmas Mulk Platformasi 🏠⛓️
+# 80toqqiz - Blokcheyn Asosidagi Ko'chmas Mulk Platformasi 🏠⛓️
 
-**EstateChain** — bu ko'chmas mulk ob'ektlarini (uy, yer, ofis) blokcheyn tizimida xavfsiz ro'yxatdan o'tkazish, egalik huquqini tekshirish va shaffof savdo operatsiyalarini amalga oshirish uchun mo'ljallangan professional Web3 loyihasi.
+**80toqqiz** — bu ko'chmas mulk ob'ektlarini (uy, yer, ofis) blokcheyn tizimida xavfsiz ro'yxatdan o'tkazish, egalik huquqini tekshirish va shaffof savdo operatsiyalarini amalga oshirish uchun mo'ljallangan professional Web3 loyihasi.
 
 Ushbu loyiha ko'chmas mulk bozorida shaffoflikni oshirish va firibgarlikning oldini olish maqsadida har bir mulkni **ERC-721 (NFT)** standarti asosida raqamli aktivga aylantiradi.
 
@@ -70,7 +70,7 @@ npm run dev
 1. **GitHub**: Kodni GitHub-ga yuklash:
    ```bash
    git add .
-   git commit -m "EstateChain: Professional real estate platform"
+   git commit -m "80toqqiz: Professional real estate platform"
    git push origin main
    ```
 2. **Vercel**: Frontendni Vercel platformasiga ulab, avtomatik deploy qilish.
@@ -78,8 +78,8 @@ npm run dev
 ---
 
 ## 👤 Muallif
-**Azizbek - @azizbekce**  
-Hamyon: `0xA89c45b89b0558e866c5B983E27a61Df6b0FA968`
+**Odilbek - @muhamadovodilbek2-dot**  
+Hamyon: `0x7b6AAE8F15b2C6b6d4F5b1Aa1970639e37b4Bd8A`
 
 ---
 

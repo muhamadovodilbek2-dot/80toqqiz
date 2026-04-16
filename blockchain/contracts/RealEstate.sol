@@ -39,7 +39,7 @@ contract RealEstate is ERC721, ERC721Enumerable, ERC721URIStorage, Ownable, Reen
     event AccessGranted(uint256 indexed tokenId, address indexed viewer);
     event PriceUpdated(uint256 indexed tokenId, uint256 newPrice);
 
-    constructor(address initialOwner) ERC721("EstateChain", "ESTATE") Ownable(initialOwner) {}
+    constructor(address initialOwner) ERC721("80toqqiz", "TOQQIZ") Ownable(initialOwner) {}
 
     /**
      * @dev Register a new property on the blockchain.
